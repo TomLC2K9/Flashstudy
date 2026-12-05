@@ -1,6 +1,15 @@
 <!DOCTYPE html>
 <html lang="vi">
 <head>
+  <!-- Khung nhập API Key để bật tính năng AI trên GitHub Pages -->
+<div class="bg-slate-900 border border-slate-800 p-4 rounded-xl mb-6 flex flex-col sm:flex-row items-center gap-3">
+  <div class="flex items-center gap-2 text-sm text-slate-300 font-medium whitespace-nowrap">
+    <svg class="w-5 h-5 text-indigo-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 7a2 2 0 012 2m4 0a6 6 0 01-7.743 5.743L11 17H9v2H7v2H4a1 1 0 01-1-1v-2.586a1 1 0 01.293-.707l5.964-5.964A6 6 0 1121 9z"></path></svg>
+    Gemini API Key:
+  </div>
+  <input type="password" id="userApiKey" placeholder="Dán API Key của bạn vào đây (AI tự động lưu)" class="w-full bg-slate-950 border border-slate-700 text-slate-200 px-3 py-2 rounded-lg text-sm focus:outline-none focus:border-indigo-500" oninput="localStorage.setItem('gemini_user_api_key', this.value)">
+  <span class="text-xs text-slate-500 whitespace-nowrap">Lưu tự động</span>
+</div>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Read & Summarize AI — Luyện Tóm Tắt & Học Từ Vựng Thông Minh</title>
